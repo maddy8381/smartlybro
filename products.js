@@ -39,6 +39,36 @@ window.CATEGORIES = ["All", "Finance & UPI", "Apps", "Gadgets", "Shopping"];
 
 window.PRODUCTS = [
   {
+    id: "lavna-smart-lock-bluetooth",
+    name: "Lavna Smart Lock — Bluetooth",
+    category: "Gadgets",
+    tagline: "Smart door lock you can control over Bluetooth with the app.",
+    points: [],
+    link: "https://link.amazon/B08tZUXaA",
+    code: "",
+    reward: "",
+    cta: "Buy on Amazon",
+    badge: "",
+    logo: "🔐",
+    color: "#eef2ff",
+    featured: false
+  },
+  {
+    id: "lavna-smart-lock-wi-fi",
+    name: "Lavna Smart Lock — Wi-Fi",
+    category: "Gadgets",
+    tagline: "Smart door lock you can control over Wi-Fi with the app.",
+    points: [],
+    link: "https://link.amazon/B02SMgO4X",
+    code: "",
+    reward: "",
+    cta: "Buy on Amazon",
+    badge: "",
+    logo: "🔐",
+    color: "#eef2ff",
+    featured: false
+  },
+  {
     id: "kiwi-upi",
     name: "Kiwi — Credit Card on UPI",
     category: "Finance & UPI",
