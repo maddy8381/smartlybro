@@ -35,9 +35,54 @@ window.SITE = {
   }
 };
 
-window.CATEGORIES = ["All", "Finance & UPI", "Apps", "Gadgets", "Shopping"];
+window.CATEGORIES = ["All", "Finance & UPI", "Apps", "Gadgets", "Shopping", "Home & Electrical"];
 
 window.PRODUCTS = [
+  {
+    id: "rccb-residual-current-circuit-breaker-pick-2",
+    name: "RCCB — Residual Current Circuit Breaker (Pick 2)",
+    category: "Home & Electrical",
+    tagline: "Another RCCB option to protect your home wiring from shock and earth leakage.",
+    points: [],
+    link: "https://link.amazon/B0ge24HTk",
+    code: "",
+    reward: "",
+    cta: "Buy on Amazon",
+    badge: "",
+    logo: "⚡",
+    color: "#eef2ff",
+    featured: false
+  },
+  {
+    id: "rccb-residual-current-circuit-breaker",
+    name: "RCCB — Residual Current Circuit Breaker",
+    category: "Home & Electrical",
+    tagline: "Protects your home wiring from electric shock and earth leakage.",
+    points: [],
+    link: "https://link.amazon/B09FssyzM",
+    code: "",
+    reward: "",
+    cta: "Buy on Amazon",
+    badge: "",
+    logo: "⚡",
+    color: "#eef2ff",
+    featured: false
+  },
+  {
+    id: "prcd-portable-residual-current-device",
+    name: "PRCD — Portable Residual Current Device",
+    category: "Home & Electrical",
+    tagline: "Plug-in shock protection for power tools and appliances.",
+    points: [],
+    link: "https://link.amazon/B0h7T9BMW",
+    code: "",
+    reward: "",
+    cta: "Buy on Amazon",
+    badge: "",
+    logo: "🔌",
+    color: "#eef2ff",
+    featured: false
+  },
   {
     id: "lavna-smart-lock-bluetooth",
     name: "Lavna Smart Lock — Bluetooth",
